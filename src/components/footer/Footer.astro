@@ -247,15 +247,26 @@ const socialLinkClass =
     </div>
 
     <div
-      class="border-black-100 mt-12 flex flex-col gap-3 border-t pt-8 sm:mt-14 sm:flex-row sm:items-center sm:justify-between"
+      class="border-black-100 mt-12 grid gap-3 border-t pt-8 sm:mt-14 sm:grid-cols-3 sm:items-center"
     >
-      <p class="text-black-400 text-sm">
+      <p class="text-black-400 text-sm sm:justify-self-start">
         &copy; {new Date().getFullYear()} IziBook. Toate drepturile rezervate.
+      </p>
+      <p class="text-black-400 text-center text-sm text-pretty sm:justify-self-center">
+        Website, aplicatie mobila &amp; aplicatie web realizate de{' '}
+        <a
+          href="https://sitera.ro"
+          rel="nofollow"
+          title="Deschide site-ul Sitera"
+          class="text-black-500 underline decoration-black-200 underline-offset-[0.25em] transition-colors duration-200 hover:decoration-black-400 focus-visible:outline-primary-500 rounded-sm focus-visible:outline-2 focus-visible:outline-offset-2"
+        >
+          Sitera
+        </a>
       </p>
       <a
         href={`mailto:${site.email}`}
         title={`Trimite email la ${site.email}`}
-        class="text-black-400 hover:text-black-500 text-sm no-underline transition-colors duration-200"
+        class="text-black-400 hover:text-black-500 text-sm no-underline transition-colors duration-200 sm:justify-self-end sm:text-right"
       >
         {site.email}
       </a>
